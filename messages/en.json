@@ -1,0 +1,334 @@
+{
+  "site": {
+    "openGraphLocale": "en_US",
+    "description": "{name}, software engineer at {company}. Read about my projects and career, or ask my AI twin.",
+    "socialLabel": "{position} at {company}",
+    "skipToContent": "Skip to content",
+    "privacy": "Privacy"
+  },
+  "profile": {
+    "position": "Software Engineer",
+    "location": "Mannheim, DE",
+    "home": "near Heidelberg, Germany",
+    "tagline": "Software engineer at BAUHAUS, building checkout and payment experiences people can rely on."
+  },
+  "home": {
+    "intro": {
+      "greeting": "Hi, I’m <name>Sebastian Britner</name>, a software engineer living near Heidelberg. At BAUHAUS I build checkout and payment experiences, the part of a shop where things simply have to work.",
+      "background": "I studied computer science at <german>Universität Trier</german> and joined BAUHAUS in 2023. Since then I’ve worked on the Web Shop and our Flutter App. Outside of work, I like to spend my time with my dog Mila.",
+      "contact": "Get in touch",
+      "photo": "Sebastian smiling in a lime green T-shirt, walking Mila, a brown dog, down a cobbled old town street"
+    },
+    "journey": "Journey",
+    "projects": "Projects",
+    "contact": {
+      "title": "Let’s talk.",
+      "text": "I’m always up for a conversation about software engineering: what’s new, what’s next, and what’s just hype."
+    }
+  },
+  "projectPage": {
+    "year": "Year",
+    "role": "Role",
+    "stack": "Stack",
+    "moreProjects": "More projects",
+    "allProjects": "All projects",
+    "next": "Next<hidden> project</hidden>",
+    "socialLabel": "Project by {name}",
+    "socialAlt": "A project by {name}"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "This page doesn’t exist, or it has moved.",
+    "home": "Go to the home page",
+    "projects": "See all projects"
+  },
+  "privacy": {
+    "title": "Privacy",
+    "description": "How the website of {name} handles personal data.",
+    "intro": "This site sets no cookies and shows no ads. Here is which personal data it handles, and why.",
+    "responsible": {
+      "title": "Who is responsible",
+      "text": "{name}, <email></email>."
+    },
+    "visit": {
+      "title": "Visiting the site",
+      "text": "The site is hosted by Vercel Inc., USA. To deliver a page and to protect the site from attacks, Vercel processes your IP address, the time, the address of the page and details your browser sends, such as its version. Vercel is certified under the EU-US Data Privacy Framework. The legal basis is my legitimate interest in a site that works and is secure (Art. 6(1)(f) GDPR). More in <link>Vercel’s privacy notice</link>."
+    },
+    "statistics": {
+      "title": "Statistics",
+      "text": "I use Vercel Web Analytics to see which pages are read. It records the page, the site you came from, your approximate location, and your type of device, operating system and browser. It works without cookies: a hash made from the request tells visits apart, and it is discarded after 24 hours. I only see totals. The legal basis is my legitimate interest in improving the site (Art. 6(1)(f) GDPR)."
+    },
+    "twin": {
+      "title": "The AI twin",
+      "text": "The chat is optional and only starts after you agree. The answers come from an AI, not from me. To create them, your messages and the last part of the conversation are sent to OpenRouter, Inc., USA, which passes them on to a provider that runs the language model. These companies can be outside the EU, where data protection can be weaker and authorities may have wider access to data.",
+      "providers": "I only allow providers that don’t train their models on your messages and don’t routinely store them. A provider may keep messages to prevent abuse.",
+      "conversations": "This site doesn’t save conversations. Yours stays in the open page and is gone once you reload or close it.",
+      "ipAddress": "Your IP address is used for a short time to limit the number of questions.",
+      "confidential": "Please don’t write anything confidential or sensitive.",
+      "legalBasis": "The legal basis is your consent (Art. 6(1)(a) GDPR, and Art. 49(1)(a) GDPR for the transfer to countries outside the EU). You can withdraw it at any time for the future: stop using the chat, or reload the page and it asks you again. The limit on questions is based on my legitimate interest in preventing abuse (Art. 6(1)(f) GDPR). More in <link>OpenRouter’s privacy policy</link>."
+    },
+    "device": {
+      "title": "Stored on your device",
+      "text": "If you choose “Pause motion”, your browser remembers it in its local storage until you resume motion. That entry never leaves your device."
+    },
+    "email": {
+      "title": "Writing to me",
+      "text": "If you send me an email, I use your address and message to answer you, and delete them when they are no longer needed (Art. 6(1)(f) GDPR)."
+    },
+    "rights": {
+      "title": "Your rights",
+      "text": "You can ask me what I know about you, and have it corrected, deleted, restricted or handed over to you. You can object to anything based on my legitimate interest. Just write to <email></email>. You can also complain to a data protection authority, for example the one where you live."
+    },
+    "lastChanged": "Last changed on 25 December 2026."
+  },
+  "nav": {
+    "label": "Primary",
+    "home": "{initials}, home",
+    "backToTop": "{initials}, back to top",
+    "journey": "Journey",
+    "projects": "Projects",
+    "contact": "Contact",
+    "askTwin": "Ask AI",
+    "menu": "Menu"
+  },
+  "ui": {
+    "newTab": "(opens in a new tab)",
+    "now": "Now",
+    "pauseMotion": "Pause motion",
+    "resumeMotion": "Resume motion",
+    "petMila": "Pet Mila, Sebastian’s dog",
+    "screens": {
+      "label": "Screens",
+      "change": "Change the screen",
+      "previous": "Previous screen",
+      "next": "Next screen",
+      "open": "Open the {name} screen",
+      "opened": "{name} screen",
+      "position": "{name}, screen {current} of {total}",
+      "close": "Close"
+    }
+  },
+  "twin": {
+    "open": "Ask my AI twin",
+    "title": "Sebastian’s digital twin",
+    "subtitle": "AI · knows my career",
+    "newChat": "New chat",
+    "close": "Close chat",
+    "conversation": "Conversation",
+    "you": "You:",
+    "twin": "Sebastian’s twin:",
+    "thinking": "Thinking",
+    "replied": "Sebastian’s twin replied",
+    "followUps": "Suggested questions",
+    "tryAgain": "Try again",
+    "notice": {
+      "opening": "Opening the chat…",
+      "failed": "The chat couldn’t be loaded. Please try again."
+    },
+    "welcome": {
+      "title": "Hi, I’m Sebastian’s digital twin.",
+      "text": "Ask me about my work at BAUHAUS, the projects I’ve built and the tools I use."
+    },
+    "consent": {
+      "title": "Before we start",
+      "text": "I’m an AI and can make mistakes. To answer you, your messages are sent to OpenRouter and an AI provider, also outside the EU, for example in the USA. Please don’t share anything confidential. Details are in the <link>privacy notice</link>.",
+      "agree": "Agree and start chatting"
+    },
+    "composer": {
+      "label": "Your question",
+      "placeholder": "Ask about my work or projects…",
+      "send": "Send",
+      "stop": "Stop answering",
+      "disclaimer": "An AI twin. It can make mistakes, so for anything important, <link>reach the real me</link>."
+    },
+    "questions": {
+      "work": "What do you work on at BAUHAUS?",
+      "projects": "Which projects are you proud of?",
+      "stack": "What’s your tech stack?",
+      "hire": "Why should we hire you?",
+      "studies": "Where did you study?",
+      "start": "How did you start at BAUHAUS?",
+      "payments": "Which payment methods did you work on?",
+      "backend": "How do you work with the backend teams?",
+      "testing": "How do you test your work?",
+      "flutter": "Do you still work with Flutter?",
+      "thesis": "What was your bachelor’s thesis about?",
+      "trDashboard": "What does tr-dashboard show?",
+      "creartion": "How does CreARtion work?",
+      "foodpool": "Why did you build FoodPool?",
+      "contact": "How can I reach you?"
+    },
+    "errors": {
+      "general": "Something went wrong while I was answering.",
+      "unavailable": "My AI twin isn’t available right now.",
+      "tooManyQuestions": "That’s a lot of questions! Please give me a few minutes, or write to me by email.",
+      "conversationTooLong": "This conversation has become too long for me. Please start a new chat.",
+      "unreadable": "I couldn’t read that message. Please try a new chat.",
+      "noQuestion": "Please ask a question first.",
+      "questionTooLong": "Please keep messages under {max} characters.",
+      "interrupted": "Sorry, I lost my train of thought. Please try again in a moment."
+    }
+  },
+  "career": {
+    "location": "Mannheim, Germany",
+    "period": "{start} – {end}",
+    "present": "Present",
+    "duration": "{years, plural, =0 {} one {# yr} other {# yrs}} {months, plural, =0 {} one {# mo} other {# mos}}",
+    "softwareEngineer": {
+      "title": "Software Engineer",
+      "note": "I play a key part in building and improving the checkout of our Web Shop. My focus is the payment frontend, where I helped bring PayPal Express, Apple Pay and Google Pay to our customers with Adyen. For our backend teams, I’m the go-to contact when we define processes, flows and API contracts.",
+      "cards": "Helped integrate credit card payments with Adyen, too.",
+      "data": "Designed how we fetch and cache data with SWR.",
+      "communication": "Led the communication with the Cart and Payment teams, and contributed to API design.",
+      "quality": "Improved release quality through end-to-end tests and QA practices."
+    },
+    "associate": {
+      "title": "Associate Software Engineer",
+      "note": "Joined as a trainee: first on the Flutter app, then on the Web Shop, where I helped move the checkout off its legacy frontend, supported its internationalisation for countries like Switzerland and took the lead on several topics.",
+      "trainee": "Trainee programme: a fast track with rotations through several teams, where I learned agile ways of working, with their pros and cons, and got much better at communicating across teams.",
+      "app": "App: integrated Storybook, updated the UI to the design system and built features such as product sharing.",
+      "web": "Web: built and maintained frontend integrations for the checkout.",
+      "sideProject": "Side project: a KPI dashboard with data from GA4, the App Store and the Play Store, on Google Cloud with Terraform."
+    },
+    "degree": {
+      "title": "B.Sc. Computer Science",
+      "note": "A bit of everything, plus a good dose of theory. I left with a broad overview of technologies and a deep understanding of theoretical computer science: why things work, not just how. Along the way I learned Java and, for databases, SQL."
+    },
+    "skillGroups": {
+      "languages": "Languages & frameworks",
+      "testing": "Testing & quality",
+      "payments": "Checkout & payments",
+      "ai": "AI-assisted coding",
+      "cloud": "Cloud & analytics",
+      "architecture": "Architecture & collaboration"
+    },
+    "skills": {
+      "endToEndTesting": "End-to-end testing",
+      "qa": "QA practices",
+      "creditCards": "Credit card payments",
+      "checkoutFlows": "Checkout flows",
+      "swr": "SWR caching & data fetching",
+      "apiContracts": "API contracts",
+      "apiDesign": "API design",
+      "integration": "Cross-team integration"
+    },
+    "spokenLanguages": {
+      "german": { "name": "German", "level": "Native" },
+      "english": { "name": "English", "level": "Professional working" },
+      "russian": { "name": "Russian", "level": "Elementary" }
+    }
+  },
+  "projects": {
+    "trDashboard": {
+      "summary": "A private dashboard for the Trade Republic export: wealth, returns, trades, taxes and card spending.",
+      "note": "Not an official Trade Republic product, shown with demo data.",
+      "why": {
+        "heading": "Why I built it",
+        "text": "The Trade Republic app is where I invest. I wanted a better, minimal place to understand it, one that answers the simple questions at a glance: what do I own, how am I doing, and what do I spend?"
+      },
+      "tour": {
+        "heading": "A look around",
+        "text": "Pick a screen or swipe, and open one to see all of it."
+      },
+      "screens": {
+        "overview": {
+          "name": "Overview",
+          "text": "Everything at a glance: wealth, returns, taxes and card spending.",
+          "alt": "Cards for wealth, returns and taxes, each with one large figure, above a card with the spending of the month"
+        },
+        "wealth": {
+          "name": "Wealth",
+          "text": "Cash and positions, and how they have grown over the years.",
+          "alt": "A ring chart of portfolio and cash, an area chart of their growth since 2022, and a list of all positions"
+        },
+        "returns": {
+          "name": "Returns",
+          "text": "Price gains, dividends and interest, compared with a savings account and the MSCI World.",
+          "alt": "A ring chart of the realised returns, bars for each month, and a comparison with a savings account and the MSCI World"
+        },
+        "trading": {
+          "name": "Trading",
+          "text": "Every buy and sell on the price line, with the average cost.",
+          "alt": "A line chart of the ASML share price. Dots mark four buys and two sells, and a stepped line shows the average cost"
+        },
+        "taxes": {
+          "name": "Taxes",
+          "text": "German capital gains tax, and how much of the tax-free allowance is used.",
+          "alt": "A ring that shows a fully used tax-free allowance, and the tax of the year, what was withheld and what is still open"
+        },
+        "card": {
+          "name": "Card",
+          "text": "Spending by category and month, with the Saveback and Round-Up rewards.",
+          "alt": "A silver bank card, two cards for Saveback and Round-Up, a ring chart of spending by category, and bars for each month"
+        }
+      }
+    },
+    "aquaplane": {
+      "summary": "My bachelor’s thesis: a web app that compares two arguments and explains which one is more convincing, and why.",
+      "paperLink": "Read the paper",
+      "problem": {
+        "heading": "The problem",
+        "text": "Language models can judge which of two arguments is stronger, but most are trained for accuracy, not for explaining themselves. People can’t see which qualities led to a decision, so it seems subjective."
+      },
+      "howItWorks": {
+        "heading": "How it works",
+        "measure": "Measures features of each argument, such as personal attacks, the truth of its claims, spelling and dramatic language.",
+        "compare": "Compares both arguments feature by feature, then decides on logic, rhetoric, dialectic and the overall winner by majority vote.",
+        "explain": "Explains every decision interactively, from the overall result down to single features."
+      },
+      "paper": {
+        "heading": "The paper",
+        "text": "The thesis became a paper that I wrote with Lorik Dumani and Ralf Schenkel from Trier University: “AQUAPLANE: The Argument Quality Explainer App”, published at CIKM 2023, the ACM conference on information and knowledge management."
+      }
+    },
+    "creartion": {
+      "summary": "An augmented reality app for building virtual sculptures and simple prototypes from basic 3D shapes, right in your room.",
+      "cover": "Two hands holding a phone. On its screen, a virtual table with a mug stands in the real room behind it.",
+      "challenge": {
+        "heading": "The challenge",
+        "text": "Virtual shapes only feel like part of the room if handling them is simple and intuitive. In this study project with a fellow student, user studies showed us which interactions work best for placing, selecting and editing shapes."
+      },
+      "placing": {
+        "heading": "Placing shapes",
+        "text": "Choose from ten basic shapes, from cubes and cylinders to cones and spheres. A guide shows where they will land, and a tap places them."
+      },
+      "toolsHeading": "Eight tools to shape them",
+      "tools": {
+        "select": { "name": "Select", "text": "Tap one shape or several." },
+        "move": {
+          "name": "Move",
+          "text": "Move the phone, or use the arrow controls."
+        },
+        "resize": { "name": "Resize", "text": "Spread two fingers." },
+        "rotate": { "name": "Rotate", "text": "Turn three circular sliders." },
+        "stretch": {
+          "name": "Stretch",
+          "text": "Pick an axis, then spread two fingers."
+        },
+        "color": {
+          "name": "Colour",
+          "text": "Mix red, green and blue, and set the transparency."
+        },
+        "copy": { "name": "Copy", "text": "One tap for a duplicate." },
+        "delete": {
+          "name": "Delete",
+          "text": "Several ways to clear shapes away."
+        }
+      }
+    },
+    "foodpool": {
+      "summary": "A mobile app that organises recipes, plans the meals of the week and turns the plan into a shopping list.",
+      "cover": "Several phones showing the app: a recipe list, a weekly plan and a shopping list",
+      "why": {
+        "heading": "Why I built it",
+        "text": "I wanted to make everyday cooking at home more efficient. Without an overview of your recipes, you end up cooking the same dishes again and again."
+      },
+      "features": {
+        "heading": "What it does",
+        "recipes": "Keeps your own recipes with a photo, ingredients and an optional link, and makes them searchable.",
+        "plan": "Creates a random plan for the week. You can swap dishes, drag them to another day and tick them off.",
+        "shoppingList": "Combines the ingredients of the plan into one shopping list that you can adjust."
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="520 268 531 343" width="531" height="343">
+  <mask id="gap">
+    <path fill="#fff" d="M520 268h531v343H520z"/>
+    <ellipse cx="700.5" cy="376.5" rx="207" ry="134.5" fill="#000"/>
+  </mask>
+  <g stroke-width="6" stroke-linejoin="round">
+    <g mask="url(#gap)" fill="#fff" stroke="#fff">
+      <ellipse cx="870" cy="439" rx="175" ry="103"/>
+      <path d="m889 540 65 64.5V528z"/>
+    </g>
+    <g fill="#34c759" stroke="#34c759">
+      <ellipse cx="700.5" cy="376.5" rx="175" ry="102.5"/>
+      <path d="M616 463v78.5l67-64z"/>
+    </g>
+  </g>
+</svg>
